@@ -467,7 +467,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -1068,6 +1068,22 @@
         "restrictions": "",
         "role": "Technology Development Low- and Medium-Voltage Intern",
         "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506492"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/030aed57-0dbd-4ea7-b5b6-8a988f47f20c",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Software Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -3443,6 +3459,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/0833e02a-b108-45fd-979b-26a8b08ffebb",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Junior Software Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "29d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -4243,7 +4275,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Calico Labs",
@@ -4627,7 +4659,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -4972,6 +5004,22 @@
         "restrictions": "",
         "role": "Summer Intern - Index Design",
         "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Dallas-TX/Summer-intern--Index-Design_332681-2"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/0ce79688-8ef5-4ade-977c-c1f9f962eb71",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Junior Mainframe Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -5427,7 +5475,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "ASRC Federal",
@@ -5779,6 +5827,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/0f04da7a-b687-4037-9801-2e842aeea9d5",
+        "location": "Vancouver, BC, Canada",
+        "restrictions": "",
+        "role": "Electromechanical Design Engineer Intern",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "28d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -5923,7 +5987,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "ASRC Federal",
@@ -6627,6 +6691,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "17d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/10d97092-5e54-461c-a8fd-5bb2b7cf3b4d",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Data Scientist Intern Co-op",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "21d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -6687,6 +6767,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/10fe903b-be71-4e62-97bf-cb2843b15f07",
+        "location": "Sunnyvale, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AIML Resident - Cellular Software AIML 🎓",
+        "url": "https://jobs.apple.com/en-us/details/200700440"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -6995,7 +7091,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "12d",
+        "age": "13d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Tesla",
@@ -7183,6 +7279,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "NVIDIA",
+        "key": "https://simplify.jobs/p/125d150d-1186-4962-bfb2-f25ebc50328e",
+        "location": "United States",
+        "restrictions": "",
+        "role": "Technical Marketing Engineer Intern",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -8323,7 +8435,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Seaman Corporation",
@@ -8371,7 +8483,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "5d",
+        "age": "6d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Amazon",
@@ -8835,7 +8947,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "ASRC Federal",
@@ -10963,7 +11075,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Celestica",
@@ -11587,7 +11699,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "12d",
+        "age": "13d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Synopsys",
@@ -12387,7 +12499,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Tiffany & Co.",
@@ -13315,6 +13427,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/22bf44ad-49d4-4d00-9a94-a72ce3a22464",
+        "location": "Cambridge, MA",
+        "restrictions": "",
+        "role": "AIML Resident - Audio Algorithms",
+        "url": "https://jobs.apple.com/en-us/details/200700404"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -13699,6 +13827,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Smartsheet",
+        "key": "https://simplify.jobs/p/239ceb8f-5634-4723-b9f3-14df2d753a9b",
+        "location": "Bellevue, WA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Create, Onboarding & Learning Team",
+        "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -13731,7 +13875,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Propio Language Services",
@@ -14019,7 +14163,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Celestica",
@@ -15011,6 +15155,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Equitable Holdings",
+        "key": "https://simplify.jobs/p/26a661fc-89be-4fa6-937b-fb944cd87b46",
+        "location": "NYC",
+        "restrictions": "",
+        "role": "Marketing Insights & Analytics Intern",
+        "url": "https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "10d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -15123,7 +15283,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "GoFundMe",
@@ -16387,7 +16547,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -16867,6 +17027,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "14d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/2ba0d5ff-5d06-4faa-9343-fe526c198827",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Vehicle Controls",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -17171,6 +17347,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "17d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/2cbcf249-591e-461b-b7e9-8f587dca153f",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -17299,7 +17491,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -18723,7 +18915,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -19055,6 +19247,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/31e0d081-3906-480a-a65e-2cf895b3d906",
+        "location": "Cupertino, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AI/ML Resident - Multimodal Intelligence 🎓",
+        "url": "https://jobs.apple.com/en-us/details/200700448"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -20687,6 +20895,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/365a4f58-ffb0-4533-8501-02efceeec941",
+        "location": "Cupertino, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AI/ML Resident - Machine Intelligence Neural Design 🎓",
+        "url": "https://jobs.apple.com/en-us/details/200700015"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -24947,7 +25171,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Celestica",
@@ -25468,6 +25692,22 @@
         "restrictions": "",
         "role": "AI Post-Training and Model Alignment Intern",
         "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova---AGI---AI-Post-Training-and-Model-Alignment-Intern---Summer-2027_R5054822-2"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Royal Bank of Canada",
+        "key": "https://simplify.jobs/p/42f71950-206a-4ea6-af9e-bf17c0e6ceb5",
+        "location": "Bedford, NS, Canada",
+        "restrictions": "",
+        "role": "Capital Markets Co-op - QTS, Software Developer",
+        "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037-1"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -27107,7 +27347,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Zoox",
@@ -27443,7 +27683,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Tesla",
@@ -27875,7 +28115,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Celestica",
@@ -28067,7 +28307,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Calico Labs",
@@ -32611,6 +32851,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/55821df9-e543-488c-bd8c-25cb8a2d01c9",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Software Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "6d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -36115,7 +36371,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Robinhood",
@@ -38547,7 +38803,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -38771,7 +39027,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -40147,7 +40403,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Red Bull",
@@ -41491,7 +41747,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -42511,6 +42767,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Applied Materials",
+        "key": "https://simplify.jobs/p/6f564b4e-3141-47e6-a262-28e6621b7f97",
+        "location": "Santa Clara, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AI/Machine Learning Engineering Intern 🎓",
+        "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -43699,7 +43971,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Echodyne",
@@ -44483,6 +44755,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/7466f99f-3aaa-41a2-890b-9de442779959",
+        "location": "Toronto, ON, Canada; Vancouver, BC, Canada",
+        "restrictions": "",
+        "role": "Software Engineering Intern - Applications, Infotainment & Mobile",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "7d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
@@ -44751,6 +45039,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Tesla",
+        "key": "https://simplify.jobs/p/7534dbba-8a29-424c-abf0-67e8176eca9f",
+        "location": "Bellevue, WA",
+        "restrictions": "",
+        "role": "Machine Learning Software Engineer Intern - Information Security",
+        "url": "https://www.tesla.com/careers/search/job/293242"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -46419,7 +46723,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -46668,6 +46972,22 @@
         "restrictions": "",
         "role": "Electrical/Embedded Software Engineer Intern",
         "url": "https://job-boards.greenhouse.io/lexingtonmedical/jobs/5400236008"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/7a0f1059-a3fb-4142-ac5e-468981347313",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Junior Software Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -49507,7 +49827,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "ASRC Federal",
@@ -50595,7 +50915,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "HighTower Advisors",
@@ -51299,6 +51619,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "24d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "HP Inc.",
+        "key": "https://simplify.jobs/p/86986b0a-d325-48fc-a76a-2a19e27b7677",
+        "location": "Spring, TX",
+        "restrictions": "",
+        "role": "Personal Systems Engineer Intern",
+        "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "10d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -51715,7 +52051,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -51983,6 +52319,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "NetApp",
+        "key": "https://simplify.jobs/p/88b9f54e-ac55-43e1-9b3e-886a0505d11a",
+        "location": "Morrisville, NC",
+        "restrictions": "",
+        "role": "Data Analyst Intern",
+        "url": "https://jobs.netapp.com/job/Morrisville-Intern-Data-Analyst-NC-27560/1450622400/?ats=successfactors"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -52687,6 +53039,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Tesla",
+        "key": "https://simplify.jobs/p/8a8235b9-0209-4902-835b-e388fcb5d70a",
+        "location": "Palo Alto, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Service Engineering Toolbox Team",
+        "url": "https://www.tesla.com/careers/search/job/293239"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -53523,7 +53891,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "5d",
+        "age": "6d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Vontier",
@@ -54004,6 +54372,22 @@
       "attempts": 0,
       "job": {
         "age": "1mo",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/8ddf59b7-b42c-4118-8298-15293992d364",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Vehicle Controls",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Burlington Stores",
@@ -54255,6 +54639,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "15d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/8e681b5c-c521-40e4-a535-69fa07742503",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Data Engineering Intern - AI & Analytics",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -54735,6 +55135,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/8fb1250c-b479-46f9-b252-d919fd611859",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Connected Systems",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -55379,7 +55795,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -55551,6 +55967,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/91a26100-c8a0-4a7e-8cb4-b3dee25b0072",
+        "location": "Cupertino, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AIML Resident - Proactive AI 🎓",
+        "url": "https://jobs.apple.com/en-us/details/200700423"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -55740,6 +56172,22 @@
         "restrictions": "",
         "role": "Camera Design Implementation Intern",
         "url": "https://qualcomm.eightfold.ai/careers/job/446721664170"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "17d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/921e1cb2-1427-4a31-b163-872df75c61c8",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Software Developer Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -57123,6 +57571,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/9603052b-7458-4f4d-acf0-a95e127b4e26",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Data Engineering Intern - AI & Analytics",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -57299,7 +57763,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Tahoe Therapeutics",
@@ -58339,7 +58803,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -58380,6 +58844,22 @@
         "restrictions": "",
         "role": "Electrical Validation Intern - BS",
         "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Electrical-Validation-Intern--BS---Summer-2027_2603795"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "14d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/99d6c7ec-5296-4d7e-8985-d22dc7e1851e",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Data Engineering Intern - AI & Analytics",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083/application?embed=true"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -59299,7 +59779,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -59443,7 +59923,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -59647,6 +60127,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "NetApp",
+        "key": "https://simplify.jobs/p/9ce27aa9-9944-427f-8055-7786f468c674",
+        "location": "Morrisville, NC; San Jose, CA",
+        "restrictions": "",
+        "role": "Product Manager Intern",
+        "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -61500,6 +61996,22 @@
         "restrictions": "",
         "role": "Software Engineer Intern",
         "url": "https://caci.wd1.myworkdayjobs.com/external/job/Reston-VA-US/Software-Engineering-Intern---Summer-2027_332041"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Royal Bank of Canada",
+        "key": "https://simplify.jobs/p/a1b59a0c-a92c-4250-ac78-df897f85ed4a",
+        "location": "Bedford, NS, Canada",
+        "restrictions": "",
+        "role": "Capital Markets Intern - Quantitative Technology Services, Software Developer",
+        "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -63951,6 +64463,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "NetApp",
+        "key": "https://simplify.jobs/p/a8455548-e33d-410b-833c-6e89b502bf91",
+        "location": "Morrisville, NC; San Jose, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Cloud",
+        "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -67347,7 +67875,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "27d",
+        "age": "28d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Toyota Research Institute",
@@ -67987,6 +68515,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/b24d7620-3341-43b3-9941-d96a5e56a725",
+        "location": "Palo Alto, CA; Irvine, CA",
+        "restrictions": "",
+        "role": "Electromechanical Design Engineering Intern - Summer 2027",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "6d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -68019,7 +68563,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -68259,7 +68803,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "4d",
+        "age": "5d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Tesla",
@@ -69811,6 +70355,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "NetApp",
+        "key": "https://simplify.jobs/p/b6bd5afe-e6d5-4021-9b95-bde61e905548",
+        "location": "Morrisville, NC; San Jose, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Systems",
+        "url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -69855,6 +70415,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Handshake",
+        "key": "https://simplify.jobs/p/b6d632d9-d720-428f-b6e4-599f9905ce5f",
+        "location": "SF",
+        "restrictions": "",
+        "role": "Software Engineer Intern",
+        "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -70115,7 +70691,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Calico Labs",
@@ -71219,7 +71795,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -72563,7 +73139,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -74435,7 +75011,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Landmark Credit Union",
@@ -75171,6 +75747,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "17d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/c4265dc5-cc5b-456e-9afd-cf338941c13b",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Data Analyst Co-op Intern",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "12d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -75347,7 +75939,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "All Options",
@@ -75567,6 +76159,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/c54fb2a9-d765-4bca-af78-7370ae7da11f",
+        "location": "Pittsburgh, PA",
+        "restrictions": "",
+        "role": "AI/ML Resident - Human Centered Machine Learning",
+        "url": "https://jobs.apple.com/en-us/details/200700397"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -76851,6 +77459,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "24d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "HP Inc.",
+        "key": "https://simplify.jobs/p/c88f2475-ca40-43c0-a5d4-eec34a0d8d5e",
+        "location": "Spring, TX",
+        "restrictions": "",
+        "role": "Personal Systems Engineering Intern",
+        "url": "https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -77763,7 +78387,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Standard Aero",
@@ -78339,7 +78963,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Acquired Data Solutions",
@@ -79251,7 +79875,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Twenty-Six Defense",
@@ -79299,7 +79923,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Tesla",
@@ -79475,7 +80099,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "5d",
+        "age": "6d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "BNSF Railway",
@@ -80451,7 +81075,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Melaleuca",
@@ -80595,7 +81219,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -80835,6 +81459,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1mo",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Western Digital",
+        "key": "https://simplify.jobs/p/d3951cd3-3f6a-4824-81c1-7a07742e7b8b",
+        "location": "Fremont, CA; Rochester, MN; San Jose, CA; Irvine, CA; Colorado Springs, CO; Longmont, CO",
+        "restrictions": "",
+        "role": "Software Engineering Intern",
+        "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975819"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -80899,7 +81539,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -81087,6 +81727,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Tesla",
+        "key": "https://simplify.jobs/p/d40a2fdf-63c8-44e0-8dc3-7a251d2b85ae",
+        "location": "Palo Alto, CA",
+        "restrictions": "",
+        "role": "Embedded Software Engineer Intern - Silicon Development",
+        "url": "https://www.tesla.com/careers/search/job/289496"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -81427,7 +82083,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "ICONIQ Capital",
@@ -81868,6 +82524,22 @@
         "restrictions": "",
         "role": "System Level Verification Engineer Intern",
         "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "📈 Quantitative Finance Internship Roles",
+        "closed": false,
+        "company": "Bank of Montreal",
+        "key": "https://simplify.jobs/p/d5eda5e0-b40f-449a-af19-54b42a1c03f4",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Global Markets Analyst Intern - Quantitative",
+        "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -82431,6 +83103,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Apple",
+        "key": "https://simplify.jobs/p/d77a5d10-a5a4-49df-9701-7e019c69b4ec",
+        "location": "Cupertino, CA",
+        "restrictions": "Advanced degree required",
+        "role": "AIML Resident - Applied Sensing & Health 🎓",
+        "url": "https://jobs.apple.com/en-us/details/200700419"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -83427,6 +84115,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "1d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "NVIDIA",
+        "key": "https://simplify.jobs/p/da02d604-348f-4496-a2eb-16f94427a7b5",
+        "location": "Santa Clara, CA; United States",
+        "restrictions": "Advanced degree required",
+        "role": "PhD Research Intern - Agentic Cybersecurity 🎓",
+        "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -83971,7 +84675,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -86771,7 +87475,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "ICONIQ Capital",
@@ -87667,7 +88371,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -87843,7 +88547,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "AMETEK",
@@ -88724,6 +89428,22 @@
       "attempts": 0,
       "job": {
         "age": "1mo",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian and Volkswagen Group Technologies",
+        "key": "https://simplify.jobs/p/e7500a2c-bd92-4028-8f01-891cbc833f6a",
+        "location": "Vancouver, BC, Canada",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Vehicle Controls",
+        "url": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application?embed=true"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Field AI",
@@ -89331,7 +90051,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Dymon Asia Capital",
@@ -89619,7 +90339,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -89891,7 +90611,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Dymon Asia Capital",
@@ -90979,7 +91699,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "CAS",
@@ -92275,7 +92995,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "HighTower Advisors",
@@ -94675,6 +95395,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "26d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Rivian",
+        "key": "https://simplify.jobs/p/f5b09d18-9b94-4cce-b6c8-840474b2c52d",
+        "location": "Palo Alto, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - AI Platform, Autonomy",
+        "url": "https://careers.rivian.com/jobs/37339?icims=1&lang=en-us"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "5d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -94751,6 +95487,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "1mo",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Western Digital",
+        "key": "https://simplify.jobs/p/f5e89752-6a73-42f3-8fb4-9b065c8ce9e8",
+        "location": "Fremont, CA; Rochester, MN; San Jose, CA; Irvine, CA; Colorado Springs, CO; Longmont, CO",
+        "restrictions": "",
+        "role": "Hardware Engineering Intern",
+        "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -94995,7 +95747,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "5d",
+        "age": "6d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "BioMarin",
@@ -97011,7 +97763,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Infleqtion",
@@ -97043,7 +97795,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "20d",
+        "age": "21d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "TikTok",
@@ -97859,7 +98611,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "26d",
+        "age": "27d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -98499,7 +99251,7 @@
   ],
   "meta": {
     "delivery_resume": "0",
-    "etag": "\"0cf66391094fe0a44cd303264f919a1a851f5032699c31de9cbf9bd2f628c839\"",
+    "etag": "\"2c5ea582e7fb159318f498550e3d2dd323d606a56423867433dfe7135a631b96\"",
     "fetch_attempts": "0",
     "fetch_resume": "0",
     "initialized": "1",
