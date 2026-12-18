@@ -691,7 +691,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -2303,6 +2303,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/05bd5365-2569-4690-997d-fb4dbed11218",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern: Web Platform",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -4339,7 +4355,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Johns Hopkins Applied Physics Laboratory",
@@ -6063,6 +6079,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/0f71552f-e4ed-419c-b53b-7f05cfde40df",
+        "location": "Madison, WI; Chicago, IL; Louisville, CO",
+        "restrictions": "",
+        "role": "Embedded Systems Intern - Time-Sensitive Networks",
+        "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -9347,6 +9379,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/174f070d-2e45-4f7a-8afd-30f8632a481c",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "E-commerce Data Analytics Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -9935,6 +9983,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/1959e6c8-365c-409a-9262-0893c1fb0f49",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -10755,7 +10819,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Schneider Electric",
@@ -10835,7 +10899,23 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Veolia",
+        "key": "https://simplify.jobs/p/1c0b3a83-e4a4-411d-b934-aa145c6d33c9",
+        "location": "Boulder, CO",
+        "restrictions": "",
+        "role": "Manufacturing Software Engineer Intern",
+        "url": "https://jobs.smartrecruiters.com/Veolia/744000167701749"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "15d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "SOCOTEC UK & Ireland",
@@ -11283,7 +11363,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "5d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Basecamp Research",
@@ -13299,6 +13379,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/21dfa584-5eda-4853-8111-39212d377565",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Customer Care Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -14563,7 +14659,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "17d",
+        "age": "18d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Robert Bosch Venture Capital",
@@ -18499,7 +18595,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Honeywell Aerospace",
@@ -18655,6 +18751,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Northrop Grumman",
+        "key": "https://simplify.jobs/p/2fb8216a-906a-4b5f-a731-81778b96edfe",
+        "location": "Buffalo, NY",
+        "restrictions": "",
+        "role": "Software Digital Engineering Intern",
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -20691,7 +20803,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Fanatics",
@@ -21235,7 +21347,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Point72",
@@ -23679,6 +23791,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/3d27c960-8e56-4eca-a1ae-3a8959a96c98",
+        "location": "Louisville, KY",
+        "restrictions": "",
+        "role": "QGG Intern",
+        "url": "https://apply.workable.com/infleqtion/j/7AB448C2A1/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -28307,7 +28435,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Thorlabs",
@@ -32067,6 +32195,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/532ca7f5-3797-45ee-a5f9-8056b0b0c5ae",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "HR Data Analytics Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -34867,7 +35011,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -35411,6 +35555,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Netflix",
+        "key": "https://simplify.jobs/p/5b8f718b-3ea3-4d5e-ab10-cbb4d63bb461",
+        "location": "LA; Los Gatos, CA",
+        "restrictions": "Advanced degree required",
+        "role": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control 🎓",
+        "url": "https://explore.jobs.netflix.net/careers/job/790320171999"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
@@ -35811,7 +35971,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Bandwidth",
@@ -39427,7 +39587,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Microsoft",
@@ -39871,6 +40031,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/6757830f-f771-47fc-9d9a-df816bca557d",
+        "location": "Madison, WI; Chicago, IL; Louisville, CO",
+        "restrictions": "Advanced degree required",
+        "role": "Embedded Systems Intern - Distributed Online Decoders 🎓",
+        "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -40355,7 +40531,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Microsoft",
@@ -40963,7 +41139,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -40991,6 +41167,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/6a346774-dde3-4a51-a606-f760912c9acf",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Systems Analytics Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9047"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -41411,7 +41603,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "28d",
+        "age": "29d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "MSA Safety",
@@ -42787,6 +42979,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/6e8e85a9-629d-4383-a967-a5e3b0a49d18",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Data Scientist Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "5d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -43107,7 +43315,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Allianz",
@@ -47011,7 +47219,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Road Commission for Oakland County",
@@ -49875,6 +50083,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/811dc095-3d12-49e5-b74d-393724e1bffe",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "AI & Automation Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "8d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -49891,7 +50115,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Allianz",
@@ -50179,6 +50403,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/81e5aff1-fee6-4713-a22b-29dfb879bd42",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Junior Front-End Developer Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -50351,6 +50591,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Northrop Grumman",
+        "key": "https://simplify.jobs/p/824818a5-4410-4f46-b9e2-5c1ac74ea90c",
+        "location": "Buffalo, NY",
+        "restrictions": "",
+        "role": "Embedded Software Engineer Intern",
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -50723,7 +50979,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Allianz",
@@ -55119,6 +55375,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/8e63a7f6-73dd-4de6-ba40-4151ac6be73c",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Data Scientist Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -59619,6 +59891,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/9a173904-5283-448f-a3e2-d5fff0d53b07",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "AI Innovation Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -59839,6 +60127,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Arup",
+        "key": "https://simplify.jobs/p/9aec578b-eede-428d-a791-ff33f1a26e1a",
+        "location": "NYC",
+        "restrictions": "",
+        "role": "Geospatial Digital Consulting Intern",
+        "url": "https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -60307,7 +60611,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Alayacare",
@@ -61315,6 +61619,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/9e8602fa-8c9f-4878-bc04-c061f5c164b7",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Data Scientist Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -61491,7 +61811,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -64195,7 +64515,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Mott MacDonald",
@@ -64643,7 +64963,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "12d",
+        "age": "13d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Seven Research",
@@ -65875,7 +66195,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Frazer-Nash Consultancy",
@@ -68691,7 +69011,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Medpace",
@@ -68915,7 +69235,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "TikTok",
@@ -69507,7 +69827,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Javelin Global Commodities",
@@ -71795,7 +72115,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Allianz",
@@ -72723,7 +73043,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -74259,7 +74579,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "0d",
+        "age": "1d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "GreenLancer",
@@ -79379,7 +79699,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Renesas Electronics",
@@ -80739,7 +81059,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Noblis",
@@ -80883,7 +81203,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "BNSF Railway",
@@ -85171,6 +85491,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/da9d9471-8b37-4378-8e09-fba3a159599b",
+        "location": "Madison, WI; Chicago, IL; Louisville, CO",
+        "restrictions": "Advanced degree required",
+        "role": "Embedded Systems Intern - Hardware Acceleration for QEC 🎓",
+        "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -87683,6 +88019,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Corsair",
+        "key": "https://simplify.jobs/p/e1362021-90d4-482b-bf69-5e4114b5f1f5",
+        "location": "Milpitas, CA",
+        "restrictions": "",
+        "role": "Software Engineering: Ecommerce Platform Intern",
+        "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -87951,6 +88303,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/e20e9dce-e688-4dcb-827c-18655c84d614",
+        "location": "Madison, WI",
+        "restrictions": "",
+        "role": "Software Engineer Intern",
+        "url": "https://apply.workable.com/infleqtion/j/762CA7A812/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -90595,7 +90963,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Medpace",
@@ -95107,7 +95475,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -95119,6 +95487,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Infleqtion",
+        "key": "https://simplify.jobs/p/f2c170d2-4a72-45cf-bdb0-2f4a6bcc56ff",
+        "location": "Boulder, CO",
+        "restrictions": "",
+        "role": "Software Engineer Intern",
+        "url": "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -96643,7 +97027,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "TikTok",
@@ -97363,7 +97747,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Medpace",
@@ -99123,6 +99507,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Northrop Grumman",
+        "key": "https://simplify.jobs/p/fceead39-b0e5-4b02-8d4e-6728dbd1e602",
+        "location": "Buffalo, NY",
+        "restrictions": "",
+        "role": "Hardware Electronics Engineer Intern",
+        "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -100243,7 +100643,7 @@
   ],
   "meta": {
     "delivery_resume": "0",
-    "etag": "\"100ac28262643331fc2999196971db0a6f5a7f7e4c6d22d458efa61a2a6a0baf\"",
+    "etag": "\"a8922de54694754a37d006438ec43074d06ace340a71d27f9bfe363271bbee8d\"",
     "fetch_attempts": "0",
     "fetch_resume": "0",
     "initialized": "1",
