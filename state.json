@@ -243,7 +243,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "17d",
+        "age": "18d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Pinterest",
@@ -707,6 +707,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/01eff99c-f5e2-4aff-8677-102d318b3d06",
+        "location": "Burlington, MA",
+        "restrictions": "",
+        "role": "Software Developer Intern",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531804"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "7d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
@@ -723,7 +739,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -2707,7 +2723,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Universal Health Services",
@@ -2876,6 +2892,22 @@
         "restrictions": "",
         "role": "Backend Software Engineer Intern - Innovative Growth",
         "url": "https://lifeattiktok.com/search/7667934860750063925"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/06c15868-53bc-4180-8c00-7c3c71743dd6",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Customer Experience Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149047"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -4115,6 +4147,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/09b5bee1-e167-4a3e-a60a-e452fa9686d3",
+        "location": "Baton Rouge, LA",
+        "restrictions": "",
+        "role": "Application Developer Intern - Oracle",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -4291,7 +4339,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -5779,7 +5827,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Veolia",
@@ -6211,7 +6259,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "20d",
+        "age": "21d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Ekimetrics",
@@ -6275,7 +6323,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Engelhart",
@@ -6323,7 +6371,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Genius Sports",
@@ -6371,7 +6419,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "0d",
+        "age": "1d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Point72",
@@ -7347,7 +7395,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Waymo",
@@ -7571,7 +7619,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Siemens",
@@ -7663,6 +7711,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/127c3479-03b7-43a6-93cf-e6a2e79ae1a0",
+        "location": "Detroit, MI; Wilsonville, OR",
+        "restrictions": "",
+        "role": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -8275,7 +8339,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Port Authority NY NJ",
@@ -8431,6 +8495,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "22d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "WoodmenLife",
+        "key": "https://simplify.jobs/p/14940adb-94de-4cd6-a44e-3c170fdf7deb",
+        "location": "Omaha, NE",
+        "restrictions": "",
+        "role": "Software Engineer Intern",
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -8639,6 +8719,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Shape Corp",
+        "key": "https://simplify.jobs/p/1500289f-9f9a-446b-803c-3bd8a496a4f7",
+        "location": "Grand Haven, MI",
+        "restrictions": "",
+        "role": "Digital Transformation Engineer Intern",
+        "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -9107,6 +9203,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/15f23e06-43f8-4d21-8f89-c4b4cc330694",
+        "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA",
+        "restrictions": "",
+        "role": "Product Manager Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -9219,7 +9331,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "0d",
+        "age": "1d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Summit Credit Union",
@@ -10227,6 +10339,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/19300c5b-34d6-48c0-87aa-17f7f5788b73",
+        "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "AI Foundations Research Intern - Research Scientist",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "8d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -11171,7 +11299,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Schneider Electric",
@@ -12147,7 +12275,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "24d",
+        "age": "25d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "KPMG",
@@ -12735,6 +12863,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/1f6994e4-cfef-43ec-baf8-45318248d228",
+        "location": "Burlington, MA",
+        "restrictions": "",
+        "role": "Software Developer Intern",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -13347,6 +13491,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/210ba796-d5b4-4afe-ad54-0c88769e9479",
+        "location": "Baton Rouge, LA",
+        "restrictions": "",
+        "role": "Data Engineer Intern - AI & Analytics",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "26d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
@@ -13555,7 +13715,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "PhysicsX",
@@ -14163,7 +14323,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "SambaNova Systems",
@@ -14579,6 +14739,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/23d12c11-28c4-4676-880b-197c39932640",
+        "location": "Remote in USA",
+        "restrictions": "",
+        "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -14883,7 +15059,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "28d",
+        "age": "29d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "PQShield",
@@ -14915,7 +15091,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Lands' End",
@@ -14963,7 +15139,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Langan Engineering & Environmental Services",
@@ -15267,7 +15443,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Rubrik",
@@ -15283,7 +15459,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Scotiabank",
@@ -15811,6 +15987,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Plexus",
+        "key": "https://simplify.jobs/p/2689fe95-8e9e-418d-924f-c8a0bad5889b",
+        "location": "Neenah, WI",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Summer 2027",
+        "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -15951,6 +16143,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/26d345e6-f0a5-4665-8f77-a562eea59e94",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "Advanced degree required",
+        "role": "Quantum Control Systems FPGA Developer Intern 🎓",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -17219,7 +17427,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Langan Engineering & Environmental Services",
@@ -17427,6 +17635,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/2a77c46c-e48c-4fc4-b7fe-2a92f58e8994",
+        "location": "Mason, OH",
+        "restrictions": "",
+        "role": "Software Development Intern - LCS",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/526187"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -17439,6 +17663,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/2a9c09c1-58d5-49a2-8b2b-3525a9930975",
+        "location": "Monroe, LA",
+        "restrictions": "",
+        "role": "Data Engineer Intern - AI & Analytics",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -17459,7 +17699,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Motional",
@@ -17779,7 +18019,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Techo-Bloc",
@@ -17987,7 +18227,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Rocket Lab Corporation",
@@ -18243,7 +18483,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "TE Connectivity",
@@ -18915,7 +19155,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Phoenix Contact",
@@ -19135,6 +19375,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/2f2931fd-7994-4761-9130-2bd2b5c8d110",
+        "location": "Poughkeepsie, NY",
+        "restrictions": "",
+        "role": "Quantum Hardware Test Engineer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -19443,7 +19699,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Medpace",
@@ -20047,6 +20303,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "9d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/31930c75-21c4-460c-a8cf-a5f8336774d0",
+        "location": "Lexington, MA",
+        "restrictions": "",
+        "role": "Quality Systems Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Lexington---BIO-OPS/XMLNAME-2027-Summer-Internship-Program--Quality-Systems-Intern_R0193999"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -20931,7 +21203,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Waymo",
@@ -21363,7 +21635,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "NetJets",
@@ -21539,7 +21811,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Fanatics",
@@ -21727,6 +21999,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/35db6aaf-29f0-4e83-becd-b410e6f031b1",
+        "location": "Austin, TX; Rochester, MN",
+        "restrictions": "",
+        "role": "Power Firmware Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -22179,7 +22467,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Continental Properties",
@@ -22191,6 +22479,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "McLaren",
+        "key": "https://simplify.jobs/p/37106ed9-def8-4553-a505-ee797d7b65b3",
+        "location": "Woking, UK",
+        "restrictions": "",
+        "role": "Data Engineering Industrial Placement Intern",
+        "url": "https://mclaren.avature.net/careers/JobDetail/59976"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -22355,7 +22659,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Synopsys",
@@ -22655,6 +22959,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/389bda62-0cc1-423a-86ec-af6294b5b6b7",
+        "location": "Remote in USA",
+        "restrictions": "",
+        "role": "Software Development Intern - Simulation and Test Solutions",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -23443,6 +23763,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "Stellantis",
+        "key": "https://simplify.jobs/p/3a7777ea-6929-45b1-99be-cdc60df5cc16",
+        "location": "Auburn Hills, MI; Remote in USA",
+        "restrictions": "",
+        "role": "North America Planning Student Program Intern - Feature Planning",
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -24083,7 +24419,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Intuitive Surgical",
@@ -24239,6 +24575,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/3bd68da7-347e-4e5e-b896-f73879fab7ac",
+        "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA",
+        "restrictions": "",
+        "role": "Software Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -24851,7 +25203,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "20d",
+        "age": "21d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Integration Innovation (i3)",
@@ -25507,7 +25859,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Post Holdings",
@@ -26003,7 +26355,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Medpace",
@@ -26371,6 +26723,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "3d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/417b777f-b3c1-493e-ad1c-f062177322c8",
+        "location": "Brooklyn Park, MN",
+        "restrictions": "",
+        "role": "Deviation Data Analysis and Continuous Improvement Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Brooklyn-Park-MN/XMLNAME-2027-Summer-Internship-Program--Deviation-Data-Analysis-and-Continuous-Improvement-Intern_R0193743"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -26543,6 +26911,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "2d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/41fb6e07-a2c6-4362-aa3a-ebd585b667c9",
+        "location": "Round Lake, IL",
+        "restrictions": "",
+        "role": "Manufacturing Science AI/ML Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -26963,7 +27347,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Microsoft",
@@ -27071,6 +27455,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Stellantis",
+        "key": "https://simplify.jobs/p/433f8fc1-2cb3-4583-a09d-b7a84e5a65e5",
+        "location": "Auburn Hills, MI; Remote in USA",
+        "restrictions": "",
+        "role": "Planning Student Program Intern - Data Analytics",
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -27379,7 +27779,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Medical Associates Clinic & Health Plans",
@@ -28579,7 +28979,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Forward Networks",
@@ -29123,7 +29523,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Microsoft",
@@ -29187,6 +29587,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "iA",
+        "key": "https://simplify.jobs/p/489aec7e-79ee-4b50-b088-edb9d113b989",
+        "location": "Binghamton, NY",
+        "restrictions": "",
+        "role": "Data Analyst Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -29235,7 +29651,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "TikTok",
@@ -30083,7 +30499,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -30143,6 +30559,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/4b547dc5-16f8-4577-a9c8-53493cad2971",
+        "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "AI Foundations Research Intern - Software Engineer",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -30499,7 +30931,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "SharkNinja",
@@ -30627,6 +31059,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/4c46b0d1-b141-4ec3-8fbf-bf8d19fe395c",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Microsoft Agentic AI Engineer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "4d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -30659,7 +31107,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Salesforce",
@@ -31427,6 +31875,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/4e43dc35-a5aa-4e80-b5f5-8b47f6bbd29f",
+        "location": "Montreal, QC, Canada; Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Application Modernization Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -31583,6 +32047,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Shape Corp",
+        "key": "https://simplify.jobs/p/4eb18ce9-7c12-44ee-a3fb-e69bd2400fff",
+        "location": "Grand Haven, MI",
+        "restrictions": "",
+        "role": "Computer Science Engineer Intern",
+        "url": "https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -32131,6 +32611,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Stellantis",
+        "key": "https://simplify.jobs/p/500544a0-5e40-4c78-9e28-20241ad2b556",
+        "location": "Auburn Hills, MI",
+        "restrictions": "",
+        "role": "Product Design Office – AI Design Intern - PDO",
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -32255,6 +32751,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/504498f0-35f9-4930-aa84-f09741c589ec",
+        "location": "Burlington, MA",
+        "restrictions": "",
+        "role": "Software Development Intern - EDA",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -32531,7 +33043,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "21d",
+        "age": "22d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "First Citizens BancShares",
@@ -33491,6 +34003,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Lam Research",
+        "key": "https://simplify.jobs/p/53388657-0874-4904-999e-f019afd2287e",
+        "location": "Waltham, MA",
+        "restrictions": "Advanced degree required",
+        "role": "Computational Software Engineer Intern 🎓",
+        "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "16d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -33871,6 +34399,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/5405ee06-dfe9-4eff-abe1-f3a4af1ca6f2",
+        "location": "San Jose, CA; Yorktown Heights, NY",
+        "restrictions": "Advanced degree required",
+        "role": "AI-Native Hardware-Software Co-design Research Intern 🎓",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -35007,6 +35551,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Hendrickson",
+        "key": "https://simplify.jobs/p/56aa4008-3337-454e-a89c-08d6a2bea17f",
+        "location": "Canton, OH",
+        "restrictions": "",
+        "role": "Machine Learning Co-op",
+        "url": "https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -36355,7 +36915,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -37219,6 +37779,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/5c2594d9-d523-48e4-908b-598df09eaeac",
+        "location": "Cambridge, MA; Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Quantum Control Distributed Runtime Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "20d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -38051,7 +38627,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Amtrak",
@@ -38611,6 +39187,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/5fed1fb8-6afd-459d-b2ee-5136f3273970",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Quantum Data Scientist Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132776"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
@@ -38735,6 +39327,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/604dbd05-7190-4735-9a9e-efeae26aaf3d",
+        "location": "Rochester, NY; Poughkeepsie, NY",
+        "restrictions": "",
+        "role": "Hardware Developer Intern - Supply Chain",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -39955,7 +40563,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -40467,7 +41075,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "SambaNova Systems",
@@ -40883,6 +41491,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "iA",
+        "key": "https://simplify.jobs/p/65a7cad9-878e-455e-8345-bcad20cbb1bb",
+        "location": "Binghamton, NY",
+        "restrictions": "",
+        "role": "Product Management Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -41059,7 +41683,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Illinois Housing Development Authority",
@@ -41571,7 +42195,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Forward Networks",
@@ -41891,7 +42515,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "17d",
+        "age": "18d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Samsung Research America",
@@ -41971,7 +42595,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Space Kinetic",
@@ -42255,6 +42879,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/6971d524-7d9e-4185-b786-f7f697366c90",
+        "location": "Buffalo, NY",
+        "restrictions": "",
+        "role": "Application Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -42659,7 +43299,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "21d",
+        "age": "22d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -43135,6 +43775,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "PennEngineering",
+        "key": "https://simplify.jobs/p/6b18f431-7f94-42a9-ae10-f06cbdd5cd4f",
+        "location": "Danboro, PA; United States",
+        "restrictions": "",
+        "role": "AI & Data Intern",
+        "url": "https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -43683,7 +44339,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Scotiabank",
@@ -44019,7 +44675,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "SambaNova Systems",
@@ -44275,7 +44931,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Westinghouse Electric Company",
@@ -44303,6 +44959,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "22d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "WoodmenLife",
+        "key": "https://simplify.jobs/p/6dd0e1c7-c889-489d-9967-65a935a4148e",
+        "location": "Omaha, NE",
+        "restrictions": "",
+        "role": "Product Owner Intern",
+        "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3009"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -44595,7 +45267,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Samsung Research America",
@@ -44787,7 +45459,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -45379,7 +46051,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "CACI",
@@ -45823,6 +46495,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "Stellantis",
+        "key": "https://simplify.jobs/p/70e76852-e8dc-4b5a-8600-a79974b5e303",
+        "location": "Auburn Hills, MI; Remote in USA",
+        "restrictions": "",
+        "role": "Brands Student Program Intern - Jeep",
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -46579,6 +47267,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Stellantis",
+        "key": "https://simplify.jobs/p/72aecd9c-336f-48d7-92fa-9b6eff603910",
+        "location": "Auburn Hills, MI",
+        "restrictions": "Advanced degree required",
+        "role": "Value Creation Program Student Intern - VCP 🎓",
+        "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "21d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -46931,6 +47635,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Brady",
+        "key": "https://simplify.jobs/p/73a1a5fd-c0e2-4f87-a009-f0dc1b3d8990",
+        "location": "Lexington, KY",
+        "restrictions": "",
+        "role": "Embedded Firmware Engineer Intern",
+        "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -47212,6 +47932,22 @@
         "restrictions": "",
         "role": "Engineering Intern - Hardware & Software",
         "url": "https://carbonrobotics.com/job-openings?gh_jid=4721558006"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/7493156a-6515-4937-973c-2acb3c23a46a",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Data Services Consultant Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148574"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -48563,7 +49299,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "CareSource",
@@ -48739,7 +49475,7 @@
     {
       "attempts": 1,
       "job": {
-        "age": "1d",
+        "age": "3d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Bessemer Trust",
@@ -48883,7 +49619,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Whisker",
@@ -49283,6 +50019,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "21d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Plexus",
+        "key": "https://simplify.jobs/p/79bb2dda-ea79-4988-8004-fbf1c280b0ad",
+        "location": "Bathgate, UK",
+        "restrictions": "",
+        "role": "Hardware Engineer Intern",
+        "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -49347,7 +50099,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Planet Labs",
@@ -50003,7 +50755,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "20d",
+        "age": "21d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Tanium",
@@ -50771,7 +51523,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "17d",
+        "age": "18d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -50851,6 +51603,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/7dc87782-d2ba-4e26-87d8-d7c994c518f8",
+        "location": "Santa Clara, CA",
+        "restrictions": "",
+        "role": "Physical Design & Product Engineering Intern - EDA",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
@@ -50883,7 +51651,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -50911,6 +51679,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/7e033411-77af-4e04-a912-be78b63d299a",
+        "location": "San Jose, CA; Durham, NC; NYC; Poughkeepsie, NY",
+        "restrictions": "",
+        "role": "AI Software Engineer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -50975,6 +51759,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "21d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Vanderbilt Mortgage and Finance",
+        "key": "https://simplify.jobs/p/7e338437-78b5-4211-832e-6a623f57e18d",
+        "location": "Maryville, TN",
+        "restrictions": "",
+        "role": "Business Analytics Intern",
+        "url": "https://claytonhomes.wd1.myworkdayjobs.com/Vanderbilt/job/Maryville-TN/Business-Analytics-Internship_JR136450"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -51283,7 +52083,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "NetJets",
@@ -51827,7 +52627,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "23d",
+        "age": "24d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "SharkNinja",
@@ -52755,7 +53555,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "AbbVie",
@@ -52943,6 +53743,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/831ae0d0-2efb-450d-be02-c7294771f31c",
+        "location": "Baton Rouge, LA",
+        "restrictions": "",
+        "role": "Application Developer Intern - Oracle",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -53443,7 +54259,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Ascend Learning",
@@ -53459,7 +54275,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Major League Baseball",
@@ -53587,7 +54403,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "29d",
+        "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Wabash Valley Power Alliance",
@@ -53667,7 +54483,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Scotiabank",
@@ -53955,7 +54771,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "NinjaHoldings",
@@ -54399,6 +55215,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/8687b11c-e996-4759-a2e0-188343d27e84",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Microarchitecture / Software Intern - AI Accelerators Research",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132416"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -54915,7 +55747,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "GM Financial",
@@ -55363,7 +56195,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Skyworks",
@@ -55459,7 +56291,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Illinois Tool Works",
@@ -55507,7 +56339,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Marsh",
@@ -55923,7 +56755,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Paccar",
@@ -56003,7 +56835,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "0d",
+        "age": "1d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Evolve Technology",
@@ -56559,6 +57391,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/8c032098-5297-4a97-b4ab-9fe21d468972",
+        "location": "Chicago, IL",
+        "restrictions": "",
+        "role": "Quantum Algorithms and Quantum Machine Learning Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -58835,7 +59683,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Helcim",
@@ -59187,7 +60035,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "GM Financial",
@@ -59683,6 +60531,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/9350526b-0742-4b72-9d94-5e5527d2171f",
+        "location": "Mason, OH",
+        "restrictions": "",
+        "role": "AI Software Developer Intern - T&I",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -60147,7 +61011,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "BioMarin",
@@ -60559,6 +61423,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "TowneBank",
+        "key": "https://simplify.jobs/p/9569b440-5082-41c0-b44d-affdeec26ead",
+        "location": "Raleigh, NC; Norfolk, VA",
+        "restrictions": "",
+        "role": "Summer Intern - Data",
+        "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -61779,6 +62659,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/988f4376-0587-48cf-8f4a-c6b530522449",
+        "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY",
+        "restrictions": "Advanced degree required",
+        "role": "Quantum Performance and Demonstrations Intern 🎓",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -62003,7 +62899,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "PhysicsX",
@@ -62995,7 +63891,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Motional",
@@ -63027,7 +63923,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Nokia",
@@ -63075,7 +63971,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Alayacare",
@@ -64275,7 +65171,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "30d",
+        "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "iCapital Network",
@@ -64627,6 +65523,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "4d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/9fe8ed29-4887-4730-8298-a41591617bed",
+        "location": "Round Lake, IL",
+        "restrictions": "",
+        "role": "Business Excellence Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake-Innovation-Park/XMLNAME-2027-Summer-Internship-Program--Business-Excellence-Intern_R0193739"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "29d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -64915,7 +65827,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Samsung Research America",
@@ -65507,7 +66419,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "2d",
+        "age": "3d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "AccuWeather",
@@ -65603,7 +66515,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "28d",
+        "age": "29d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "PQShield",
@@ -66079,6 +66991,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Southern First Bank",
+        "key": "https://simplify.jobs/p/a3300e46-4857-44d3-8449-101275dd3b98",
+        "location": "Greenville, SC",
+        "restrictions": "",
+        "role": "Development/Programming Intern",
+        "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -66611,6 +67539,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/a4e372e3-e272-424f-9245-ec26e435bde7",
+        "location": "Austin, TX",
+        "restrictions": "",
+        "role": "Hardware and Systems Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
@@ -66623,6 +67567,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Ruan",
+        "key": "https://simplify.jobs/p/a4fc229d-038d-4d44-9884-426b4ca7356a",
+        "location": "Des Moines, IA",
+        "restrictions": "",
+        "role": "Application Development Intern",
+        "url": "https://myjobs.adp.com/ruan/cx/job-details?reqId=5001217853306"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -67875,7 +68835,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Investment Company Institute",
@@ -67955,7 +68915,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Motional",
@@ -68067,7 +69027,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Corcept Therapeutics",
@@ -68387,6 +69347,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/a98b5051-9641-4c47-82ea-b6b57fdacd2b",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Quantum Hardware EDA & Circuit Design Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -68579,7 +69555,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "24d",
+        "age": "25d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Waymo",
@@ -69715,7 +70691,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "NinjaHoldings",
@@ -69763,7 +70739,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "17d",
+        "age": "18d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Robert Bosch Venture Capital",
@@ -69823,6 +70799,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "9d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/aca06bb4-a1c1-4bf1-8bb9-51d7cf8787b3",
+        "location": "Lexington, MA",
+        "restrictions": "",
+        "role": "Process Data Engineer Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -70067,7 +71059,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "tarte cosmetics",
@@ -72163,7 +73155,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "0d",
+        "age": "1d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Summit Credit Union",
@@ -72319,6 +73311,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Intuitive Machines",
+        "key": "https://simplify.jobs/p/b21d5ab2-945b-4230-9e2e-83ed83f605d5",
+        "location": "Houston, TX",
+        "restrictions": "",
+        "role": "Flight Software Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=9207519357554_295&requisitionId=9207519357554_295"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -72499,7 +73507,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Airbnb",
@@ -73427,7 +74435,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "The Wonderful Company",
@@ -74163,6 +75171,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/b65fb518-d38c-4205-8ed8-0a3098335bd5",
+        "location": "Troy, MI; Livonia, MI",
+        "restrictions": "",
+        "role": "Software Development Intern - Lifecycle Collaboration Software",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532096"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "10d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
@@ -74227,7 +75251,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "8d",
+        "age": "9d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Cantor Fitzgerald",
@@ -76467,6 +77491,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/bb89704f-7de6-47d1-8016-5142ea62a803",
+        "location": "Austin, TX",
+        "restrictions": "",
+        "role": "Hardware Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -76499,7 +77539,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "24d",
+        "age": "25d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Anduril",
@@ -76755,7 +77795,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "21d",
+        "age": "22d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "GHD",
@@ -76931,7 +77971,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Banner Engineering",
@@ -77955,7 +78995,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "21d",
+        "age": "22d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Glencore",
@@ -78707,7 +79747,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Samsung Research America",
@@ -78771,7 +79811,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Bosch Home Comfort",
@@ -80115,7 +81155,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Universal Health Services",
@@ -80243,7 +81283,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "7d",
+        "age": "8d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Skyworks",
@@ -83235,6 +84275,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "TowneBank",
+        "key": "https://simplify.jobs/p/cbb14c8b-d38c-4dcd-8a9b-26c829cdbe90",
+        "location": "Suffolk, VA",
+        "restrictions": "",
+        "role": "Customer Information Systems Intern - Multiple Teams",
+        "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -83311,6 +84367,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/cc146fb7-88fc-4dfd-b137-1ac27c314d0c",
+        "location": "Huntsville, AL",
+        "restrictions": "",
+        "role": "3D Tech Intern",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532094"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -83715,7 +84787,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Lucid Motors",
@@ -83871,6 +84943,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "21d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Plexus",
+        "key": "https://simplify.jobs/p/cd8ee042-f987-4a17-879b-1e273d046379",
+        "location": "Bathgate, UK",
+        "restrictions": "",
+        "role": "Embedded Software Engineer Intern",
+        "url": "https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Embedded-Software-Engineering_R042838-1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -84243,7 +85331,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Langan Engineering & Environmental Services",
@@ -84435,7 +85523,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "14d",
+        "age": "15d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Sphere Entertainment Co.",
@@ -84479,6 +85567,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/cecf7676-8614-4d29-a144-bc3e5a9a3677",
+        "location": "Mason, OH",
+        "restrictions": "",
+        "role": "Software Developer Intern - Lifecycle Collaboration Software",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -84547,7 +85651,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Noblis",
@@ -85219,6 +86323,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "📈 Quantitative Finance Internship Roles",
+        "closed": false,
+        "company": "TowneBank",
+        "key": "https://simplify.jobs/p/d152704b-c1d1-4ce4-ae4f-5e1f0eb291ff",
+        "location": "Suffolk, VA",
+        "restrictions": "",
+        "role": "Enterprise Stress Testing Intern",
+        "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "30d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -85699,7 +86819,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Atoms",
@@ -86579,6 +87699,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/d49de9c5-1dbb-4129-a6c5-e4dd4624ae56",
+        "location": "Mason, OH",
+        "restrictions": "",
+        "role": "Software Development Intern - LCS",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -86591,6 +87727,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Siemens",
+        "key": "https://simplify.jobs/p/d4ae2a36-323b-405a-87a0-793ae2d4e550",
+        "location": "Costa Mesa, CA",
+        "restrictions": "",
+        "role": "Software Engineer Intern - Product Engineering Software",
+        "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -87020,6 +88172,22 @@
         "restrictions": "Advanced degree required",
         "role": "Product Management MBA Intern - Gaming - Content Creation And PC AI 🎓",
         "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/d5af6220-2a3d-40bf-a3c6-832a3be71a12",
+        "location": "Bedford, NS, Canada",
+        "restrictions": "",
+        "role": "Application Developer Intern - Contact Centre Solutions",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -87523,6 +88691,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Investment Company Institute",
+        "key": "https://simplify.jobs/p/d6cc9acf-c284-4e4b-9e02-1c45ca2c3932",
+        "location": "Washington, DC",
+        "restrictions": "",
+        "role": "Software Development & CRM Engineer Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -87923,7 +89107,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "24d",
+        "age": "25d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Waymo",
@@ -89267,7 +90451,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "General Motors",
@@ -89571,7 +90755,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Atoms",
@@ -90259,7 +91443,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "20d",
+        "age": "21d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Ralliant",
@@ -90547,7 +91731,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "10d",
+        "age": "11d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "City of Woodstock",
@@ -90927,6 +92111,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Southern First Bank",
+        "key": "https://simplify.jobs/p/df129ce9-0001-4dac-97e7-f969c98bad79",
+        "location": "Greenville, SC",
+        "restrictions": "",
+        "role": "Information Technology Intern",
+        "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -91651,7 +92851,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Motional",
@@ -92195,6 +93395,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/e25a7788-0092-4eb6-b9d2-0a979e232a8c",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Quantum Error Correction Theory Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "12d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -92627,7 +93843,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "9d",
+        "age": "10d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "RFA Engineering",
@@ -93491,7 +94707,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Space Kinetic",
@@ -93699,7 +94915,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "1d",
+        "age": "2d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "INNIO",
@@ -95347,6 +96563,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "6d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "SetPoint Medical",
+        "key": "https://simplify.jobs/p/e89c6f9b-262c-4356-aacc-a202a8505423",
+        "location": "Valencia, Santa Clarita, CA",
+        "restrictions": "",
+        "role": "Software/Firmware Engineer Intern/Co-op",
+        "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "3d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -95379,7 +96611,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "24d",
+        "age": "25d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "SPLC",
@@ -95491,6 +96723,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/e8eee0eb-fa42-491d-97ca-47c81b2ad85b",
+        "location": "Baton Rouge, LA",
+        "restrictions": "",
+        "role": "Data Engineer Intern - Data Services",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128824"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "5d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
@@ -95523,7 +96771,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
         "company": "Schneider Electric",
@@ -96083,6 +97331,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "Brady",
+        "key": "https://simplify.jobs/p/ea31ed9e-2978-4ecc-8aaf-d04d657e17fb",
+        "location": "Milwaukee, WI",
+        "restrictions": "",
+        "role": "Software Development Intern",
+        "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -96303,6 +97567,38 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/eb07ae5a-6cae-49be-a660-217dd335b8bd",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "AI & Automation Data Scientist Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "9d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "Takeda",
+        "key": "https://simplify.jobs/p/eb118b28-47ed-4870-b5fd-3afa67f858bf",
+        "location": "Lexington, MA",
+        "restrictions": "",
+        "role": "Quality Systems Improvement Intern",
+        "url": "https://takeda.wd502.myworkdayjobs.com/external/job/USA---MA---Hayden---45-55/XMLNAME-2027-Summer-Internship-Program--Quality-Systems---Data-Analytics-Intern_R0193710"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -97507,7 +98803,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "22d",
+        "age": "23d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "AbbVie",
@@ -97827,7 +99123,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
         "company": "Kroll Bond Rating Agency",
@@ -97871,6 +99167,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "iA",
+        "key": "https://simplify.jobs/p/ef1821f1-ff84-4c42-908e-885d23070024",
+        "location": "Indianapolis, IN",
+        "restrictions": "",
+        "role": "Software Data Engineer Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -98111,6 +99423,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "iA",
+        "key": "https://simplify.jobs/p/ef97ab8c-1e31-4d9f-b053-fd135f3ba46e",
+        "location": "Binghamton, NY",
+        "restrictions": "",
+        "role": "Software Development Engineer Intern",
+        "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -98755,7 +100083,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "16d",
+        "age": "17d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Samsung Research America",
@@ -99091,7 +100419,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "15d",
+        "age": "16d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Forward Networks",
@@ -99379,6 +100707,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "Association of Universities for Research in Astronomy",
+        "key": "https://simplify.jobs/p/f2637799-d566-402a-9b41-eb28dde082b2",
+        "location": "Boulder, CO",
+        "restrictions": "",
+        "role": "Post Bachelors Intern - Nggong",
+        "url": "https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "📈 Quantitative Finance Internship Roles",
         "closed": false,
@@ -99551,6 +100895,22 @@
       },
       "next_attempt": 1797606031.4697604,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🔧 Hardware Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/f2c2a028-1941-4930-b0b5-aa6f4d67e430",
+        "location": "Yorktown Heights, NY",
+        "restrictions": "",
+        "role": "Research Intern - Superconducting Circuit Design for Quantum Computing",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -99731,7 +101091,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Paccar",
@@ -100275,6 +101635,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/f47728e6-9778-409d-94f1-abf75132e40b",
+        "location": "Poughkeepsie, NY",
+        "restrictions": "",
+        "role": "Back End Developer Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "🔧 Hardware Engineering Internship Roles",
         "closed": false,
@@ -100300,6 +101676,22 @@
         "restrictions": "Advanced degree required",
         "role": "Data Science Intern - Magnet Program 🎓",
         "url": "https://jobs.statefarm.com/jobs/46353?icims=1"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/f4911466-0473-4276-9842-09b31854e367",
+        "location": "Bedford, NS, Canada",
+        "restrictions": "",
+        "role": "Intern Applied AI Specialist - Cloud Full Stack Development",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960"
       },
       "next_attempt": 0.0,
       "sent": 1
@@ -100435,7 +101827,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "13d",
+        "age": "14d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Amazon",
@@ -100883,6 +102275,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "💻 Software Engineering Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/f5adf16b-fd13-4168-8a0f-8329fa638d38",
+        "location": "Ottawa, ON, Canada",
+        "restrictions": "",
+        "role": "Federal Software Engineer Intern - Software Engineering",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "1mo",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -101059,7 +102467,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
         "closed": false,
         "company": "Tanium",
@@ -103027,7 +104435,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "3d",
+        "age": "4d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Henry Ford Health",
@@ -103635,7 +105043,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "28d",
+        "age": "29d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
         "company": "Atoms",
@@ -104035,6 +105443,22 @@
     {
       "attempts": 0,
       "job": {
+        "age": "0d",
+        "category": "📱 Product Management Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/fd71eada-338c-44d3-b34e-e5bf2d12f4b1",
+        "location": "Toronto, ON, Canada",
+        "restrictions": "",
+        "role": "Digital Product and Delivery Consultant Intern",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361"
+      },
+      "next_attempt": 0.0,
+      "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
         "age": "5d",
         "category": "💻 Software Engineering Internship Roles",
         "closed": false,
@@ -104175,6 +105599,22 @@
       },
       "next_attempt": 0.0,
       "sent": 1
+    },
+    {
+      "attempts": 0,
+      "job": {
+        "age": "0d",
+        "category": "🤖 Data Science, AI & Machine Learning Internship Roles",
+        "closed": false,
+        "company": "IBM",
+        "key": "https://simplify.jobs/p/fdea9f81-fb6b-4246-99fd-aefb472ffcf8",
+        "location": "Cambridge, MA; San Jose, CA; Yorktown Heights, NY",
+        "restrictions": "Advanced degree required",
+        "role": "Quantum Data Analyst Intern 🎓",
+        "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431"
+      },
+      "next_attempt": 0.0,
+      "sent": 0
     },
     {
       "attempts": 0,
@@ -104355,7 +105795,7 @@
     {
       "attempts": 0,
       "job": {
-        "age": "6d",
+        "age": "7d",
         "category": "📱 Product Management Internship Roles",
         "closed": false,
         "company": "Rubrik",
@@ -105043,7 +106483,7 @@
   ],
   "meta": {
     "delivery_resume": "0",
-    "etag": "\"4068fb5264b55a6d7de04f6ee83536ab33ef02b74dc90722a9f7a8e3dfc5170b\"",
+    "etag": "\"e05ba9f4e47e85c4ec566070188e16fae909006c7b5b304966c589152d55eb6f\"",
     "fetch_attempts": "0",
     "fetch_resume": "0",
     "initialized": "1",
