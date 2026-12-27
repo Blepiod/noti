@@ -109972,8 +109972,8 @@
   "meta": {
     "delivery_resume": "0",
     "etag": "\"0ddd7c052a7ccf4922d5b68b140e41b3f911afba7ce0f15e24107a8977d52c39\"",
-    "fetch_attempts": "0",
-    "fetch_resume": "0",
+    "fetch_attempts": "1",
+    "fetch_resume": "1798389074.1736147",
     "initialized": "1",
     "source_url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
   },
